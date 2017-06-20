@@ -1,7 +1,7 @@
 ## gSprite-Engine  
 #### Tiny 2D-animation sprite composer for interactive animation loops  
 
-Create 2D-Scenes with clickable animations on a background image, save them for later.
+Create 2D-Scenes with clickable animations on a background image, save them for later.  
 Made in one night, as little game engine for Andrei Ebi who also contributed the example animation and background image.  
 
 How to install:  
