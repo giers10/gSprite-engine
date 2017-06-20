@@ -82,4 +82,8 @@ void keyPressed() {
     save_gse();
     println("Saved");
   }
+  if (key == ENTER){
+    //+ frame.setSize
+   // fullScreen();
+  }
 }
