@@ -3,6 +3,7 @@
 
 Create 2D-Scenes with clickable animations on a background image, save them for later.  
 Made in one night, as little game engine for Andrei Ebi who also contributed the example animation and background image.  
+![](https://github.com/pr1est0r/gse/blob/master/assets/prev.gif)  
 
 How to install:  
 Get Processing 3 from http://processing.org/  
