@@ -36,6 +36,7 @@ Animation controls:
 - To scale an animation, right-click it and keep pushing while scrolling the mouse wheel.  
 - To delete an animation, right-click it and keep pushing while pressing Del.  
 - To lock an animation, so you can't move it anymore by accident, double click it. Double click again, to unlock it.  
+  
 Navigation controls:  
 - Middle mouse click to zoom in and out at fixed positions.  
 - Mouse wheel scroll to zoom dynamically.  
