@@ -1,4 +1,4 @@
-##gSprite-Engine  
+## gSprite-Engine  
 Tiny 2D-animation sprite composer for interactive animation loops  
 
 Place clickable animations on a background image.  
