@@ -31,15 +31,15 @@ animation
 Once the folder has been imported the animation should instantly be visible on the map.  
 
 Animation controls:  
-To trigger the action animation, simply left-click the animation. The action animation will be started after the current loop of the idle animation has finished.  
-To move the animation around, right-click and drag it.  
-To scale an animation, right-click it and keep pushing while scrolling the mouse wheel.  
-To delete an animation, right-click it and keep pushing while pressing Del.  
-To lock an animation, so you can't move it anymore by accident, double click it. Double click again, to unlock it.  
+- To trigger the action animation, simply left-click the animation. The action animation will be started after the current loop of the idle animation has finished.  
+- To move the animation around, right-click and drag it.  
+- To scale an animation, right-click it and keep pushing while scrolling the mouse wheel.  
+- To delete an animation, right-click it and keep pushing while pressing Del.  
+- To lock an animation, so you can't move it anymore by accident, double click it. Double click again, to unlock it.  
 Navigation controls:  
-Middle mouse click to zoom in and out at fixed positions.  
-Mouse wheel scroll to zoom dynamically.  
-Left-click on the background to drag the map around.  
+- Middle mouse click to zoom in and out at fixed positions.  
+- Mouse wheel scroll to zoom dynamically.  
+- Left-click on the background to drag the map around.  
 
 To save the setup as .gse file, press s. The program will automatically load the save file on startup. It is located in the sketches data folder. Back it up now and then ~.  
 
