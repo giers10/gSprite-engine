@@ -6,7 +6,7 @@ Click on an animation and the animation will change. Arrange a composition.
 Designed for 12FPS-animation-sequences.
 Made in one night, as little game engine for Andrei Ebi who also contributed the example animation and background image.  
 
-![](https://giers10.uber.space/giers10/gSprite-engine/src/commit/55e1ebb7f0ee3c9a64054d63e2a14a6e5ab51053/assets/prev.gif)  
+![](https://giers10.uber.space/giers10/gSprite-engine/src/branch/master/assets/prev.gif)  
 
 How to install:  
 Get Processing 3 from http://processing.org/  
